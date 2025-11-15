@@ -20,3 +20,5 @@
       И кликаю по строке выдачи с адресом https://cucumber.io
 
       Тогда я должен увидеть текст на странице "Thousands of teams worldwide trust Cucumber to deliver better products, faster."
+#:^p
+# Отредактируем файл test_project/features/web_page_test.feature. Добавим в конец файла любую информацию в формате «#<любой текст>». Сохраняем.
