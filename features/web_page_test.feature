@@ -1,6 +1,4 @@
-# encoding: UTF-8
-# language: ru
-
+# encoding: UTF-8 language: ru
 # Перед Вами пример работы тестов с UI
 
 # Ваша задача: Написать сценарий, который бы открывал делал следующее:
@@ -20,3 +18,4 @@
       И кликаю по строке выдачи с адресом https://cucumber.io
 
       Тогда я должен увидеть текст на странице "Thousands of teams worldwide trust Cucumber to deliver better products, faster."
+# Вносим правки в файл test_project/features/web_page_test.feature 
